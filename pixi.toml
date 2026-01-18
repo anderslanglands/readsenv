@@ -1,0 +1,12 @@
+[workspace]
+authors = ["Anders Langlands <anderslanglands@gmail.com>"]
+channels = ["conda-forge"]
+name = "readsenv"
+platforms = ["linux-64"]
+version = "0.1.0"
+preview = ["pixi-build"]
+
+[tasks]
+
+[dependencies]
+setsenv = { path = "../setsenv"}
